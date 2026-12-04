@@ -2,10 +2,11 @@
   {
     "id": 1,
     "date": "2026-12-04",
-    "store": "Nome da loja",
-    "title": "Título da promoção",
-    "price": "R$ 100",
-    "coupon": "CODIGO10",
-    "link": "https://link-da-promocao.com"
+    "store": "Loja Teste",
+    "title": "Impressora 3D em Promoção",
+    "price": "R$ 1.299,00",
+    "coupon": "IMAKER10",
+    "link": "https://link-da-promocao.com",
+    "image_url": "https://exemplo.com/imagem.jpg"
   }
 ]
