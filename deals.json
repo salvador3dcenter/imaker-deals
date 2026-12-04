@@ -2,11 +2,71 @@
   {
     "id": 1,
     "date": "2026-12-04",
-    "store": "Loja Teste",
-    "title": "Impressora 3D em Promoção",
-    "price": "R$ 1.299,00",
-    "coupon": "IMAKER10",
-    "link": "https://link-da-promocao.com",
-    "image_url": "https://exemplo.com/imagem.jpg"
+    "store": "Mercado Livre",
+    "title": "Impressora 3D Creality K2 Pro Combo Nivelamento Automático Bivolt",
+    "price": "R$ 7.000 (58% OFF no Pix)",
+    "coupon": "",
+    "link": "https://www.mercadolivre.com.br/impressora-3d-creality-k2-pro-combo-nivelamento-automatico-bivolt/p/MLB65150146",
+    "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_721392-MLA106301411173_012026-AB.webp"
+  },
+  {
+    "id": 2,
+    "date": "2026-12-04",
+    "store": "Mercado Livre",
+    "title": "Impressora 3d Bambu Lab A2l 110v Pf005lus",
+    "price": "R$ 4.283",
+    "coupon": "",
+    "link": "https://www.mercadolivre.com.br/impressora-3d-bambu-lab-a2l-110v-pf005lus/p/MLB76588991",
+    "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_655150-MLA114542563652_082026-AB.webp"
+  },
+  {
+    "id": 3,
+    "date": "2026-12-04",
+    "store": "Mercado Livre",
+    "title": "Filamento 3d Masterprint Petg 1.75mm 1kg Cores Cor Translucido Verde",
+    "price": "R$ 66 (33% OFF no Pix)",
+    "coupon": "",
+    "link": "https://www.mercadolivre.com.br/filamento-3d-masterprint-petg-175mm-1kg-cores-cor-translucido-verde/p/MLB68640935",
+    "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662439-MLA110917210353_042026-AB.webp"
+  },
+  {
+    "id": 4,
+    "date": "2026-12-04",
+    "store": "Mercado Livre",
+    "title": "Filamento PLA Preto Kora Premium 1Kg 1,75mm Impressora 3D FDM Korelli",
+    "price": "R$ 74 (37% OFF)",
+    "coupon": "",
+    "link": "https://www.mercadolivre.com.br/filamento-pla-preto-kora-premium-1kg-175mm-impressora-3d-fdm-korelli/p/MLB81825662",
+    "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_819557-MLB122774450411_112026-AB.webp"
+  },
+  {
+    "id": 5,
+    "date": "2026-12-04",
+    "store": "Mercado Livre",
+    "title": "Filamento Refil Filazyx Petg  1kg Varias Cores  Vermelho",
+    "price": "R$ 60 (18% OFF)",
+    "coupon": "",
+    "link": "https://www.mercadolivre.com.br/filamento-refil-filazyx-petg-1kg-varias-cores/up/MLBU5712465613",
+    "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_706899-MLB118845043430_102026-AB.webp"
+  },
+  {
+    "id": 6,
+    "date": "2026-12-04",
+    "store": "Mercado Livre",
+    "title": "Filamento para Caneta 3D - 10 cores 100m",
+    "price": "R$ 38",
+    "coupon": "",
+    "link": "https://www.mercadolivre.com.br/filamento-para-caneta-3d-10-cores-100m/p/MLB25685791",
+    "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_697652-MLA100080592665_122025-AB.webp"
+  },
+  {
+    "id": 7,
+    "date": "2026-12-04",
+    "store": "Mercado Livre",
+    "title": "Filamento Pla Branco Off White Velvet Premium 1kg - Voolt 3d",
+    "price": "R$ 89 (39% OFF)",
+    "coupon": "",
+    "link": "https://www.mercadolivre.com.br/filamento-pla-branco-off-white-velvet-premium-1kg-voolt-3d/up/MLBU3129025590",
+    "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_684600-MLB115039426108_082026-AB.webp"
   }
 ]
