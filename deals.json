@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "date": "2026-12-04",
+    "store": "Nome da loja",
+    "title": "Título da promoção",
+    "price": "R$ 100",
+    "coupon": "CODIGO10",
+    "link": "https://link-da-promocao.com"
+  }
+]
