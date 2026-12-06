@@ -1,72 +1,142 @@
 [
   {
-    "id": 1,
-    "date": "2026-12-04",
-    "store": "Mercado Livre",
-    "title": "Impressora 3D Creality K2 Pro Combo Nivelamento Automático Bivolt",
-    "price": "R$ 7.000 (58% OFF no Pix)",
-    "coupon": "",
-    "link": "https://www.mercadolivre.com.br/impressora-3d-creality-k2-pro-combo-nivelamento-automatico-bivolt/p/MLB65150146?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB6472001280&sid=affiliates",
-    "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_721392-MLA106301411173_012026-AB.webp"
+    "titulo": "Filamento Impressora 3d Masterprint Petg 1.75mm 1kg Preto",
+    "preco": "R$ 64,99",
+    "desconto": "34% OFF",
+    "link": "https://www.mercadolivre.com.br/filamento-impressora-3d-masterprint-petg-175mm-1kg/up/MLBU4360129727?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB7210122016&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_606120-MLB116464773688_092026-AB.webp"
   },
   {
-    "id": 2,
-    "date": "2026-12-04",
-    "store": "Mercado Livre",
-    "title": "Impressora 3d Bambu Lab A2l 110v Pf005lus",
-    "price": "R$ 4.283",
-    "coupon": "",
-    "link": "https://www.mercadolivre.com.br/impressora-3d-bambu-lab-a2l-110v-pf005lus/p/MLB76588991?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB5346719881&sid=affiliates",
-    "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_655150-MLA114542563652_082026-AB.webp"
+    "titulo": "Filamento Pla Impressão 3d Silk Bicolor/tricolor 1kg--sol3d Rosa/azul",
+    "preco": "R$ 107,46",
+    "desconto": "46% OFF",
+    "link": "https://www.mercadolivre.com.br/filamento-pla-impressao-3d-silk-bicolortricolor-1kg-sol3d/up/MLBU5262275902?pdp_filters=item_id%3AMLB5552253749&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB5552253749&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_945697-MLB121412895255_112026-AB.webp"
   },
   {
-    "id": 3,
-    "date": "2026-12-04",
-    "store": "Mercado Livre",
-    "title": "Filamento 3d Masterprint Petg 1.75mm 1kg Cores Cor Translucido Verde",
-    "price": "R$ 66 (33% OFF no Pix)",
-    "coupon": "",
-    "link": "https://www.mercadolivre.com.br/filamento-3d-masterprint-petg-175mm-1kg-cores-cor-translucido-verde/p/MLB68640935?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB5342891593&sid=affiliates",
-    "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662439-MLA110917210353_042026-AB.webp"
+    "titulo": "Filamento Impressora 3d Petg 1,75mm 1kg Branco Fosco Master Branco",
+    "preco": "R$ 77,66",
+    "desconto": null,
+    "link": "https://www.mercadolivre.com.br/filamento-impressora-3d-petg-175mm-1kg-branco-fosco-master/up/MLBU3836144107?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB4527212697&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_802327-MLB116761712606_092026-AB.webp"
   },
   {
-    "id": 4,
-    "date": "2026-12-04",
-    "store": "Mercado Livre",
-    "title": "Filamento PLA Preto Kora Premium 1Kg 1,75mm Impressora 3D FDM Korelli",
-    "price": "R$ 74 (37% OFF)",
-    "coupon": "",
-    "link": "https://www.mercadolivre.com.br/filamento-pla-preto-kora-premium-1kg-175mm-impressora-3d-fdm-korelli/p/MLB81825662?pdp_filters=item_id%3AMLB7978622388&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB7978622388&sid=affiliates",
-    "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_819557-MLB122774450411_112026-AB.webp"
-  },
-  {
-    "id": 5,
-    "date": "2026-12-04",
-    "store": "Mercado Livre",
-    "title": "Filamento Refil Filazyx Petg 1kg Varias Cores Vermelho",
-    "price": "R$ 60 (18% OFF)",
-    "coupon": "",
-    "link": "https://www.mercadolivre.com.br/filamento-refil-filazyx-petg-1kg-varias-cores/up/MLBU5712465613?pdp_filters=item_id%3AMLB5491050013&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB5491050013&sid=affiliates",
-    "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_706899-MLB118845043430_102026-AB.webp"
-  },
-  {
-    "id": 6,
-    "date": "2026-12-04",
-    "store": "Mercado Livre",
-    "title": "Filamento para Caneta 3D - 10 cores 100m",
-    "price": "R$ 38",
-    "coupon": "",
+    "titulo": "Filamento para Caneta 3D - 10 cores 100m",
+    "preco": "R$ 38,80",
+    "desconto": null,
     "link": "https://www.mercadolivre.com.br/filamento-para-caneta-3d-10-cores-100m/p/MLB25685791?pdp_filters=item_id%3AMLB5340006206&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB5340006206&sid=affiliates",
-    "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_697652-MLA100080592665_122025-AB.webp"
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_697652-MLA100080592665_122025-AB.webp"
   },
   {
-    "id": 7,
-    "date": "2026-12-04",
-    "store": "Mercado Livre",
-    "title": "Filamento Pla Branco Off White Velvet Premium 1kg - Voolt 3d",
-    "price": "R$ 89 (39% OFF)",
-    "coupon": "",
-    "link": "https://www.mercadolivre.com.br/filamento-pla-branco-off-white-velvet-premium-1kg-voolt-3d/up/MLBU3129025590?pdp_filters=item_id%3AMLB4033349759&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB4033349759&sid=affiliates",
-    "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_684600-MLB115039426108_082026-AB.webp"
+    "titulo": "Creality Space Pi Dry Box Secador Filamento Impressora 3d Cor 110v",
+    "preco": "R$ 499",
+    "desconto": null,
+    "link": "https://www.mercadolivre.com.br/creality-space-pi-dry-box-secador-filamento-impressora-3d-cor-110v/p/MLB47818168?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB5597474551&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_662073-MLA99981564243_112025-AB.webp"
+  },
+  {
+    "titulo": "Impressora 3d Bambu Lab A1 Mini Combo - A1MC",
+    "preco": "R$ 3.403",
+    "desconto": "12% OFF no Pix",
+    "link": "https://www.mercadolivre.com.br/impressora-3d-bambu-lab-a1-mini-combo-a1mc/p/MLB64966578?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB6222775112&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_772446-MLA116431904603_082026-AB.webp"
+  },
+  {
+    "titulo": "Caneta 3d Impressora Profissional Infantil Com Refil E Cabo Usb Parosprotect - Amarela",
+    "preco": "R$ 78,99",
+    "desconto": null,
+    "link": "https://www.mercadolivre.com.br/caneta-3d-impressora-profissional-infantil-com-refil-e-cabo-usb-parosprotect-amarela/p/MLB52125834?pdp_filters=item_id%3AMLB5528438572&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB5528438572&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_992291-MLA96110025273_102025-AB.webp"
+  },
+  {
+    "titulo": "Impressora 3d Creality Ender-3 V3 SE cor Preto",
+    "preco": "R$ 1.499",
+    "desconto": "28% OFF",
+    "link": "https://www.mercadolivre.com.br/impressora-3d-creality-ender-3-v3-se-cor-preto/p/MLB31401587?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=true#polycard_client=affiliates&wid=MLB4410147359&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_981398-MLA100060226215_122025-AB.webp"
+  },
+  {
+    "titulo": "Caneta 3d Impressora Profissional + Refil + Cabo Usb Rosa 5v Rosa",
+    "preco": "R$ 78,99",
+    "desconto": null,
+    "link": "https://www.mercadolivre.com.br/caneta-3d-impressora-profissional-refil-cabo-usb/up/MLBU1735752385?pdp_filters=item_id%3AMLB7121714560&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB7121714560&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_680608-MLB93769069946_102025-AB.webp"
+  },
+  {
+    "titulo": "Caneta 3d Impressora Profissional Infantil Com Refil E Cabo Usb Presente Brinquedo Educativa Criativo Menina Menino Roxo Kizumba",
+    "preco": "R$ 52,11",
+    "desconto": "47% OFF no Pix",
+    "link": "https://www.mercadolivre.com.br/caneta-3d-impressora-profissional-infantil-com-refil-e-cabo-usb-presente-brinquedo-educativa-criativo-menina-menino-roxo-kizumba/p/MLB56952401?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB5276194053&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_853745-MLA118066121791_092026-AB.webp"
+  },
+  {
+    "titulo": "Caneta 3d Impressora Profissional Infantil Com Refil E Cabo Usb Presente Brinquedo Educativa Criativo Menina Menino Azul Kizumba",
+    "preco": "R$ 59,90",
+    "desconto": "40% OFF",
+    "link": "https://www.mercadolivre.com.br/caneta-3d-impressora-profissional-infantil-com-refil-e-cabo-usb-presente-brinquedo-educativa-criativo-menina-menino-azul-kizumba/p/MLB56952403?pdp_filters=item_id%3AMLB5276244425&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB5276244425&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_866263-MLA118065765899_092026-AB.webp"
+  },
+  {
+    "titulo": "Caneta 3d Impressora Profissional Infantil Com Refil E Cabo Usb Presente Brinquedo Educativa Criativo Menina Menino Rosa Kizumba",
+    "preco": "R$ 56,90",
+    "desconto": "43% OFF no Pix",
+    "link": "https://www.mercadolivre.com.br/caneta-3d-impressora-profissional-infantil-com-refil-e-cabo-usb-presente-brinquedo-educativa-criativo-menina-menino-rosa-kizumba/p/MLB56952402?pdp_filters=item_id%3AMLB5276219555&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB5276219555&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_700741-MLA118066705733_092026-AB.webp"
+  },
+  {
+    "titulo": "Bico Hotend Aço Endurecido 0.4 mm para Bambu Lab A1 e A1 Mini",
+    "preco": "R$ 96,59",
+    "desconto": "31% OFF",
+    "link": "https://www.mercadolivre.com.br/bico-hotend-aco-endurecido-04-mm-para-bambu-lab-a1-e-a1-mini/p/MLB67706402?pdp_filters=item_id%3AMLB4919821349&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB4919821349&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_859987-MLA115514114405_082026-AB.webp"
+  },
+  {
+    "titulo": "Kit 4 Hotends Bambu Lab A1 A1 Mini A2L Bicos Aço 0,2 0,4 0,6 0,8mm Removíveis com Ferramentas Impressora 3D",
+    "preco": "R$ 154,23",
+    "desconto": "22% OFF",
+    "link": "https://www.mercadolivre.com.br/kit-4-hotends-bambu-lab-a1-a1-mini-a2l-bicos-aco-02-04-06-08mm-removiveis-com-ferramentas-impressora-3d/p/MLB81801598?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB5541749009&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_641469-MLA121179674577_112026-AB.webp"
+  },
+  {
+    "titulo": "Hotend Bico Impressora Bambu Lab A1 A1 Mini 0.2mm 0.4mm 0.2 Mm",
+    "preco": "R$ 89,07",
+    "desconto": "19% OFF",
+    "link": "https://www.mercadolivre.com.br/hotend-bico-impressora-bambu-lab-a1-a1-mini-02mm-04mm/up/MLBU5054502835?pdp_filters=item_id%3AMLB7573597730&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB7573597730&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_682314-MLB120974605135_112026-AB.webp"
+  },
+  {
+    "titulo": "Kit Renovix: Óleo Lubrificante Para Impressora 3d 60ml + Graxa Alta Performance 60gr",
+    "preco": "R$ 59",
+    "desconto": "15% OFF",
+    "link": "https://www.mercadolivre.com.br/kit-renovix-oleo-lubrificante-para-impressora-3d-60ml-graxa-alta-performance-60gr/up/MLBU4167158761?pdp_filters=item_id%3AMLB4823288333&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB4823288333&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_617590-MLB115900832701_082026-AB.webp"
+  },
+  {
+    "titulo": "Kit 3 Bicos Creality Ender 3 V3 Se Nozzle Impressao 3d Upper",
+    "preco": "R$ 39,90",
+    "desconto": null,
+    "link": "https://produto.mercadolivre.com.br/MLB-5666889052-kit-3-bicos-creality-ender-3-v3-se-nozzle-impressao-3d-upper-_JM?extra_comm=false&brand_comm=false#polycard_client=affiliates&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_671232-MLB119216774791_102026-AB-kit-3-bicos-creality-ender-3-v3-se-nozzle-impressao-3d-upper.webp"
+  },
+  {
+    "titulo": "Fonte Chaveada 15a 24v Chave 110/220v 500w",
+    "preco": "R$ 59,99",
+    "desconto": null,
+    "link": "https://www.mercadolivre.com.br/fonte-chaveada-15a-24v-chave-110220v-500w/p/MLB2083597411?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB2627522561&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_994734-MLB120319007808_112026-AB.webp"
+  },
+  {
+    "titulo": "Kit 2 Hotends Bambu Lab A1 A1 Mini A2L Bico Aço 0,8mm Removível Alta Vazão com Ferramentas para Impressora 3D",
+    "preco": "R$ 78",
+    "desconto": "22% OFF",
+    "link": "https://www.mercadolivre.com.br/kit-2-hotends-bambu-lab-a1-a1-mini-a2l-bico-aco-08mm-removivel-alta-vazao-com-ferramentas-para-impressora-3d/p/MLB81799570?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB8024579572&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_951383-MLA119462513272_112026-AB.webp"
+  },
+  {
+    "titulo": "Kit 2 Bico Bambu Lab A1 E A1 Mini - 2 Unidades 0,2mm Aço Temperado Hotend Com 4 Ferramentas - Bico 0,2mm Removível Alta Precisão - Peças E Acessórios Para Impressora 3d",
+    "preco": "R$ 75",
+    "desconto": "25% OFF",
+    "link": "https://www.mercadolivre.com.br/kit-2-bico-bambu-lab-a1-e-a1-mini-2-unidades-02mm-aco-temperado-hotend-com-4-ferramentas-bico-02mm-removivel-alta-precisao-pecas-e-acessorios-para-impressora-3d/p/MLB82060177?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB7980811156&sid=affiliates",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_652100-MLA120763954736_112026-AB.webp"
   }
 ]
